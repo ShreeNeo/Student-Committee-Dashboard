@@ -1,0 +1,6 @@
+Priority,Trainer,Course | Batch | Venue,Students (sample),Key feedback,Action items,Owner,Due,Status
+High,John Doe,JavaScript Basics | Batch 25 | Building A,"Alice Johnson, Bob Smith",Good engagement but need more examples,Create additional practice exercises,Training Lead,2024-02-01,Open
+Medium,Jane Smith,Python Advanced | Batch 12 | Online,"Carol White, David Brown, Eve Davis",Excellent progress on async programming,No action needed,Trainer Coach,2024-01-28,Done
+Low,Mike Wilson,React Fundamentals | Batch 8 | Main Campus,"Frank Miller, Grace Lee",Students struggling with state management,Schedule review session for hooks,Curriculum Team,2024-02-05,In Progress
+High,Sarah Connor,Full Stack | Batch 3 | Tech Hub,"Henry Wang, Ivy Chen, Jack Taylor",Backend integration needs improvement,Add more REST API examples to curriculum,Training Lead,2024-01-30,Open
+Medium,Tom Anderson,Data Science | Batch 6 | Building B,"Kelly Martinez, Leo Garcia",Strong understanding of ML concepts,Prepare capstone project guidelines,Operations,2024-02-10,Open
